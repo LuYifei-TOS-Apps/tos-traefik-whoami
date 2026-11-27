@@ -1,0 +1,33 @@
+{
+  "id": "traefik-whoami",
+  "recipe": "traefik-whoami-v1",
+  "version": "1.12.0.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-traefik-whoami#readme",
+  "official": "https://github.com/traefik/whoami",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Traefik Whoami",
+      "auth": "Traefik contributors",
+      "descript": "Inspect HTTP requests and container network details when testing a reverse proxy.",
+      "important": "Uses NAS loopback port 19241. Use synthetic values when testing request headers.",
+      "release_note": "First TOS release of Traefik Whoami."
+    },
+    "zh-cn": {
+      "name": "Traefik Whoami",
+      "auth": "Traefik 贡献者",
+      "descript": "调试反向代理时查看 HTTP 请求和容器网络信息。",
+      "important": "使用 NAS 本机回环端口 19241。测试请求头时请使用合成值。",
+      "release_note": "Traefik Whoami 首次发布 TOS 版本。"
+    },
+    "zh-hk": {
+      "name": "Traefik Whoami",
+      "auth": "Traefik 貢獻者",
+      "descript": "調試反向代理時查看 HTTP 請求和容器網絡資訊。",
+      "important": "使用 NAS 本機迴環連接埠 19241。測試請求標頭時請使用合成值。",
+      "release_note": "Traefik Whoami 首次發佈 TOS 版本。"
+    }
+  }
+}
